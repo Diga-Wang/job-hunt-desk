@@ -25,10 +25,11 @@
 
 ## 快速开始
 
-> 想直接拿成品，去 [Releases](https://github.com/Diga-Wang/job-hunt-desk/releases) 下载，不用 clone 仓库：
-> - `秋招信息工作台（共享版）.html` —— 只要开箱即用，双击打开
-> - `job-hunt-desk-完整包-v2.0.0.zip` —— HTML + 素材库模板 + 说明 + 预览图
-> - `job-hunt-desk-素材库模板.zip` —— 只要 `jobs.json` / `experience.json` / 填表说明
+> 想直接拿成品，去 [Releases](https://github.com/Diga-Wang/job-hunt-desk/releases) 下载，不用 clone 仓库
+> （Release 资产名用英文，避免中文名在 GitHub 上被截断）：
+> - `qiuzhao-workbench-v2.0.0.html` —— 开箱即用的独立 HTML，双击打开
+> - `job-hunt-desk-full-v2.0.0.zip` —— 完整包：HTML + 素材库模板 + 填表说明 + 预览图
+> - `job-hunt-desk-templates.zip` —— 只要 `jobs.json` / `experience.json` / 填表说明
 
 1. 下载 `秋招信息工作台（共享版）.html`（本仓库根目录或 Release 里都有）
 2. 双击用浏览器打开
