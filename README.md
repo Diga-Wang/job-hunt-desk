@@ -25,7 +25,12 @@
 
 ## 快速开始
 
-1. 下载本仓库的 `秋招信息工作台（共享版）.html`
+> 想直接拿成品，去 [Releases](https://github.com/Diga-Wang/job-hunt-desk/releases) 下载，不用 clone 仓库：
+> - `秋招信息工作台（共享版）.html` —— 只要开箱即用，双击打开
+> - `job-hunt-desk-完整包-v2.0.0.zip` —— HTML + 素材库模板 + 说明 + 预览图
+> - `job-hunt-desk-素材库模板.zip` —— 只要 `jobs.json` / `experience.json` / 填表说明
+
+1. 下载 `秋招信息工作台（共享版）.html`（本仓库根目录或 Release 里都有）
 2. 双击用浏览器打开
 3. 内置 14 条示例岗位 + 3 条示例经历，立即看到完整效果
 
